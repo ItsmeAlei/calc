@@ -1,6 +1,4 @@
 #!/bin/bash
-# Builds an UNSIGNED Calculator.ipa (Sideloadly signs it with your Apple ID).
-# Requires macOS + Xcode + XcodeGen (brew install xcodegen).
 set -e
 xcodegen generate
 xcodebuild -project Calculator.xcodeproj -scheme Calculator -configuration Release \
